@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kodali Nikesh Varma | AI Engineer & Developer</title>
+  <meta name="description" content="Portfolio of Kodali Nikesh Varma – Aspiring AI Engineer passionate about building intelligent AI-powered systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========= NAVIGATION ========= -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">NV<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:nikeshvarmakodali@gmail.com" class="btn-hire" id="hire-btn">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========= HERO ========= -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="hero_bg.png" alt="" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        <span class="hero-greeting">Hello, I'm</span>
+        <span class="hero-name">Kodali Nikesh<br />Varma</span>
+      </h1>
+      <p class="hero-tagline animate-fade-up delay-2">
+        <span id="typed-text"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-sub animate-fade-up delay-3">
+        Aspiring AI Engineer passionate about building intelligent AI-powered systems that solve real-world problems.
+      </p>
+      <div class="hero-actions animate-fade-up delay-4">
+        <a href="#projects" class="btn-primary" id="view-projects-btn">View My Work</a>
+        <a href="#contact" class="btn-ghost" id="contact-hero-btn">Get In Touch</a>
+      </div>
+      <div class="hero-socials animate-fade-up delay-5">
+        <a href="https://github.com/Varmakodali" target="_blank" rel="noopener" class="social-chip" id="github-hero-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/nikesh-varma-kodali-a041a7331/" target="_blank" rel="noopener" class="social-chip" id="linkedin-hero-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:nikeshvarmakodali@gmail.com" class="social-chip" id="email-hero-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap animate-float">
+      <div class="hero-img-ring"></div>
+      <div class="hero-img-ring ring-2"></div>
+      <img src="profile.png" alt="Kodali Nikesh Varma" class="hero-avatar" id="profile-img" />
+    </div>
+
+    <a href="#about" class="scroll-indicator" id="scroll-down-btn">
+      <span>Scroll</span>
+      <div class="scroll-arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </div>
+    </a>
+  </section>
+
+  <!-- ========= ABOUT ========= -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm <strong>Kodali Nikesh Varma</strong>, a BTech Computer Science Engineering student at Ramachandra College of Engineering (JNTUK), with a deep passion for Artificial Intelligence and intelligent system development.
+          </p>
+          <p class="about-body">
+            My journey began with a Diploma in Electrical &amp; Electronics Engineering, giving me strong fundamentals in hardware and systems. I then transitioned into Computer Science, where I discovered my true calling — building AI-powered solutions that solve real-world problems.
+          </p>
+          <p class="about-body">
+            I have hands-on experience through internships at Smart Bridge &amp; EduNet Foundation, and I've built projects ranging from medical diagnostic AI to weather forecasting systems.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">AI Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-details-card">
+          <h3 class="card-title">Personal Info</h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-icon">🎂</span>
+              <div><span class="info-label">Date of Birth</span><span class="info-val">April 27, 2005</span></div>
+            </li>
+            <li>
+              <span class="info-icon">📱</span>
+              <div><span class="info-label">Phone</span><span class="info-val">+91 7997651834</span></div>
+            </li>
+            <li>
+              <span class="info-icon">✉️</span>
+              <div><span class="info-label">Email</span><span class="info-val">nikeshvarmakodali@gmail.com</span></div>
+            </li>
+            <li>
+              <span class="info-icon">🌐</span>
+              <div><span class="info-label">Languages</span><span class="info-val">English, Telugu</span></div>
+            </li>
+            <li>
+              <span class="info-icon">🎓</span>
+              <div><span class="info-label">Degree</span><span class="info-val">BTech CSE (2023–2026)</span></div>
+            </li>
+          </ul>
+          <a href="mailto:nikeshvarmakodali@gmail.com" class="btn-primary btn-full" id="contact-about-btn">Let's Connect →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= SKILLS ========= -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category-card" id="skill-programming">
+          <div class="skill-cat-icon">💻</div>
+          <h3 class="skill-cat-title">Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+          </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Python</span><span>90%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>SQL</span><span>75%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-ai">
+          <div class="skill-cat-icon">🧠</div>
+          <h3 class="skill-cat-title">AI / ML / Deep Learning</h3>
+          <div class="skill-tags">
+            <span class="skill-tag accent">TensorFlow</span>
+            <span class="skill-tag accent">Keras</span>
+            <span class="skill-tag accent">CNN</span>
+            <span class="skill-tag accent">GNN</span>
+            <span class="skill-tag accent">Gen-AI</span>
+          </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Deep Learning</span><span>85%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Graph Neural Networks</span><span>80%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-cloud">
+          <div class="skill-cat-icon">☁️</div>
+          <h3 class="skill-cat-title">Cloud & Web</h3>
+          <div class="skill-tags">
+            <span class="skill-tag green">Cloud Computing</span>
+            <span class="skill-tag green">HTML</span>
+            <span class="skill-tag green">CSS</span>
+          </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Cloud Computing</span><span>70%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Web Development</span><span>75%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-soft">
+          <div class="skill-cat-icon">🤝</div>
+          <h3 class="skill-cat-title">Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag yellow">Time Management</span>
+            <span class="skill-tag yellow">Communication</span>
+            <span class="skill-tag yellow">Problem-Solving</span>
+          </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Communication</span><span>88%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Problem-Solving</span><span>92%</span></div>
+              <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="92"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= EXPERIENCE ========= -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge">Internship</div>
+            <h3 class="timeline-title">AI &amp; Machine Learning Intern</h3>
+            <p class="timeline-company">Smart Bridge &amp; APSCHE</p>
+            <p class="timeline-duration">📅 2-Month Intensive Program</p>
+            <p class="timeline-desc">
+              Completed an intensive 2-month AI/ML internship focused on real-world domain applications. Gained hands-on experience with machine learning pipelines, model training, and deployment strategies in production environments.
+            </p>
+            <div class="timeline-tags">
+              <span>Python</span><span>Machine Learning</span><span>AI Applications</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge">Internship</div>
+            <h3 class="timeline-title">AI &amp; Machine Learning Intern</h3>
+            <p class="timeline-company">EduNet Foundation &amp; APSSDC</p>
+            <p class="timeline-duration">📅 6-Week Technical Program</p>
+            <p class="timeline-desc">
+              Participated in a structured 6-week technical internship with a focused curriculum on foundational AI concepts. Worked on practical assignments covering supervised learning, neural networks, and data preprocessing.
+            </p>
+            <div class="timeline-tags">
+              <span>Deep Learning</span><span>Neural Networks</span><span>Data Processing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge">Workshop</div>
+            <h3 class="timeline-title">Gen-AI Web Development</h3>
+            <p class="timeline-company">Mentorly Workshop</p>
+            <p class="timeline-duration">📅 Active Project Involvement</p>
+            <p class="timeline-desc">
+              Developed front-end applications using Gen-AI tools and integrated AI functionalities, bridging the gap between modern web development and artificial intelligence capabilities.
+            </p>
+            <div class="timeline-tags">
+              <span>Gen-AI</span><span>Web Dev</span><span>Integration</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PROJECTS ========= -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" id="proj-skin">
+          <div class="project-img-wrap">
+            <div class="project-icon-bg skin">🔬</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tech-row">
+              <span class="tech-pill">Deep Learning</span>
+              <span class="tech-pill">CNN</span>
+              <span class="tech-pill">TensorFlow</span>
+            </div>
+            <h3 class="project-title">Skin Disease Recognition System</h3>
+            <p class="project-desc">
+              Developed a deep learning model using Convolutional Neural Networks (CNN) to predict and identify various skin diseases from medical images. The system assists healthcare professionals in diagnostics by providing accurate & fast classifications.
+            </p>
+            <div class="project-highlights">
+              <span>🎯 Medical AI</span>
+              <span>📊 Image Classification</span>
+              <span>🏥 HealthTech</span>
+            </div>
+            <a href="https://github.com/Varmakodali" target="_blank" class="project-link" id="proj-skin-link">
+              View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured" id="proj-gnn">
+          <div class="featured-badge">⭐ Featured</div>
+          <div class="project-img-wrap">
+            <div class="project-icon-bg gnn">🌐</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tech-row">
+              <span class="tech-pill">GNN</span>
+              <span class="tech-pill">Graph Neural Networks</span>
+              <span class="tech-pill">Python</span>
+            </div>
+            <h3 class="project-title">GNN Weather Forecasting System</h3>
+            <p class="project-desc">
+              Implemented a Graph Neural Network (GNN) to analyze complex spatial-temporal weather patterns. The model captures relationships between geographically connected weather stations to deliver highly accurate regional forecasts.
+            </p>
+            <div class="project-highlights">
+              <span>🌦️ Weather AI</span>
+              <span>📈 Spatial-Temporal</span>
+              <span>🔗 Graph Learning</span>
+            </div>
+            <a href="https://github.com/Varmakodali" target="_blank" class="project-link" id="proj-gnn-link">
+              View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-sign">
+          <div class="project-img-wrap">
+            <div class="project-icon-bg sign">🤟</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tech-row">
+              <span class="tech-pill">Computer Vision</span>
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">Keras</span>
+            </div>
+            <h3 class="project-title">Sign Language Recognition System</h3>
+            <p class="project-desc">
+              Created a computer vision-based system to recognize and translate hand gestures into text in real-time. This accessibility tool bridges communication gaps for the hearing-impaired community using advanced gesture recognition algorithms.
+            </p>
+            <div class="project-highlights">
+              <span>♿ Accessibility</span>
+              <span>👁️ Computer Vision</span>
+              <span>🤲 Gesture AI</span>
+            </div>
+            <a href="https://github.com/Varmakodali" target="_blank" class="project-link" id="proj-sign-link">
+              View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-genai">
+          <div class="project-img-wrap">
+            <div class="project-icon-bg gen">✨</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tech-row">
+              <span class="tech-pill">Gen-AI</span>
+              <span class="tech-pill">Web Development</span>
+              <span class="tech-pill">AI Integration</span>
+            </div>
+            <h3 class="project-title">Integrative AI in Web Application</h3>
+            <p class="project-desc">
+              Developed intelligent front-end applications by integrating Generative AI functionalities, created during a Mentorly workshop. Showcases the fusion of modern web development with practical AI capabilities for real users.
+            </p>
+            <div class="project-highlights">
+              <span>🤖 Generative AI</span>
+              <span>🌐 Web App</span>
+              <span>⚡ Real-time</span>
+            </div>
+            <a href="https://github.com/Varmakodali" target="_blank" class="project-link" id="proj-genai-link">
+              View on GitHub →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= EDUCATION ========= -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">Education &amp; Certifications</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-col">
+          <h3 class="edu-col-title">🎓 Education</h3>
+
+          <div class="edu-card" id="edu-btech">
+            <div class="edu-year-badge">2023 – 2026</div>
+            <div class="edu-icon">🏛️</div>
+            <h4 class="edu-degree">Bachelor of Technology</h4>
+            <p class="edu-field">Computer Science Engineering</p>
+            <p class="edu-institution">Ramachandra College of Engineering<br /><small>(JNTUK)</small></p>
+          </div>
+
+          <div class="edu-card" id="edu-diploma">
+            <div class="edu-year-badge">2020 – 2023</div>
+            <div class="edu-icon">📐</div>
+            <h4 class="edu-degree">Diploma in Engineering</h4>
+            <p class="edu-field">Electrical &amp; Electronics Engineering</p>
+            <p class="edu-institution">AANM &amp; VVRSR Polytechnic College<br /><small>(SBTET)</small></p>
+          </div>
+        </div>
+
+        <div class="cert-col">
+          <h3 class="edu-col-title">🏆 Certifications</h3>
+
+          <div class="cert-card" id="cert-genai">
+            <div class="cert-icon">🤖</div>
+            <div class="cert-body">
+              <h4 class="cert-name">Generative AI</h4>
+              <p class="cert-issuer">Infosys</p>
+            </div>
+            <div class="cert-badge verified">✓</div>
+          </div>
+
+          <div class="cert-card" id="cert-cloud">
+            <div class="cert-icon">☁️</div>
+            <div class="cert-body">
+              <h4 class="cert-name">Cloud Computing</h4>
+              <p class="cert-issuer">NPTEL &amp; Simplilearn</p>
+            </div>
+            <div class="cert-badge verified">✓</div>
+          </div>
+
+          <div class="cert-card" id="cert-se">
+            <div class="cert-icon">⚙️</div>
+            <div class="cert-body">
+              <h4 class="cert-name">Software Engineering</h4>
+              <p class="cert-issuer">Infosys</p>
+            </div>
+            <div class="cert-badge verified">✓</div>
+          </div>
+
+          <div class="cert-card" id="cert-agile">
+            <div class="cert-icon">🔄</div>
+            <div class="cert-body">
+              <h4 class="cert-name">Agile Software Development</h4>
+              <p class="cert-issuer">Infosys</p>
+            </div>
+            <div class="cert-badge verified">✓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CONTACT ========= -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-sub">I'm currently open to exciting AI/ML opportunities, collaborations, and internships. Let's build something amazing!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-card-icon">📱</div>
+            <div>
+              <p class="contact-card-label">Phone</p>
+              <a href="tel:+917997651834" class="contact-card-val">+91 7997651834</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-email">
+            <div class="contact-card-icon">✉️</div>
+            <div>
+              <p class="contact-card-label">Email</p>
+              <a href="mailto:nikeshvarmakodali@gmail.com" class="contact-card-val">nikeshvarmakodali@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-github">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">GitHub</p>
+              <a href="https://github.com/Varmakodali" target="_blank" class="contact-card-val">github.com/Varmakodali</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-linkedin">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/nikesh-varma-kodali-a041a7331/" target="_blank" class="contact-card-val">nikesh-varma-kodali</a>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= FOOTER ========= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">NV<span class="dot">.</span></div>
+      <p class="footer-copy">© 2026 Kodali Nikesh Varma. Built with ❤️ &amp; passion for AI.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Varmakodali" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/nikesh-varma-kodali-a041a7331/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:nikeshvarmakodali@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
